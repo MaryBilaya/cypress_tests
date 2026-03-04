@@ -1,0 +1,26 @@
+{
+  "name": "test-cypress",
+  "version": "1.0.0",
+  "description": "test cypress repo",
+  "homepage": "https://github.com/MaryBilaya/cypress_tests#readme",
+  "bugs": {
+    "url": "https://github.com/MaryBilaya/cypress_tests/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MaryBilaya/cypress_tests.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress run"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.0",
+    "cypress": "^15.9.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
